@@ -41,6 +41,7 @@ webview://https://tv.cctv.com/live/cctv11/
 #EXTINF:-1 tvg-name="CCTV12" tvg-logo="CCTV12.png" group-title="央视",CCTV-12 社会与法
 webview://https://yangshipin.cn/tv/home?pid=600001807
 webview://https://tv.cctv.com/live/cctv12/
+webview://https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=13180385922471124325
 #EXTINF:-1 tvg-name="CCTV13" tvg-logo="CCTV13.png" group-title="央视",CCTV-13 新闻
 webview://https://yangshipin.cn/tv/home?pid=600001811
 webview://https://tv.cctv.com/live/cctv13/
@@ -57,6 +58,7 @@ webview://https://tv.cctv.com/live/cctv16/
 #EXTINF:-1 tvg-name="CCTV17" tvg-logo="CCTV17.png" group-title="央视",CCTV-17 农业农村
 webview://https://yangshipin.cn/tv/home?pid=600001810
 webview://https://tv.cctv.com/live/cctv17/
+webview://https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=4496917190172866934
 #EXTINF:-1 tvg-name="CCTV4K" tvg-logo="CCTV4K.png" group-title="央视",CCTV-4K
 webview://https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=2127841942201075403
 
