@@ -1,18 +1,14 @@
-#EXTINF
-#EXTINF:-1 tvg-logo="FashionTV.png" group-title="4K",Fashion 4K「时尚」
-https://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8
+#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml","http://epg.51zmt.top:8000/e.xml","https://epg.pw/xmltv/epg_lite.xml" 
 
-#EXTINF:-1 tvg-id="苏州" tvg-name="苏州_4k" tvg-logo="苏州_4k.png" group-title="4K",苏州_4k
+#EXTINF:-1 tvg-id="湖南4K" tvg-name="湖南4K" tvg-logo="湖南4K.png" group-title="4K",湖南
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="苏州_4k" tvg-name="苏州_4k" tvg-logo="苏州_4k.png",苏州_4k
 http://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
-#EXTINF:-1 tvg-id="苏州" tvg-name="苏州_4k" tvg-logo="苏州_4k.png" group-title="4K",苏州_4k
+#EXTINF:-1 tvg-id="苏州_4k" tvg-name="苏州_4k" tvg-logo="苏州_4k.png",苏州_4k
 http://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-#EXTINF:-1 tvg-id="深圳" tvg-name="深圳_4k" tvg-logo="深圳_4k.png" group-title="4K",深圳4k
-https://cdn3.163189.xyz/163189/szws4k
 #EXTINF:-1 tvg-id="河北4k" tvg-name="河北4K" tvg-logo="河北4K.png" group-title="4K",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
-#EXTINF:-1 tvg-id="江苏4k" tvg-name="江苏4K" tvg-logo="江苏4K.png" group-title="4K",江苏4K
-http://free.cnlive.club/channel/n59e8ed26/index.m3u8
-
-#EXTINF:-1 tvg-id="北京卫视4k" tvg-name="北京卫视4K" tvg-logo="北京卫视4K.png" group-title="4K",北京卫视4K
-http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226550/1.m3u8?GuardEncType=2&accountinfo=~~V2.0~e2qS8h6u-xp3gd50vNr1sw~_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPPFD3HVWEytEVyliOxehfe%2CEND
-
+#EXTINF:-1 tvg-id="浙江4k" tvg-name="浙江4K" tvg-logo="浙江4K.png" group-title="4K",浙江4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 tvg-id="翡翠台4k" tvg-name="翡翠台4k" tvg-logo="翡翠台4k.png" group-title="4K",翡翠台4k
+http://o11.163189.xyz/stream/tvb/fct4k/
