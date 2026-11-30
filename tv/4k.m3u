@@ -12,3 +12,10 @@ https://event.pull.hebtv.com:443/live/live101.m3u8
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="翡翠台4k" tvg-name="翡翠台4k" tvg-logo="翡翠台4k.png" group-title="4K",翡翠台4k
 http://o11.163189.xyz/stream/tvb/fct4k/
+
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="江苏卫视4K.png" group-title="4K",江苏卫视4K
+http://117.66.250.157:5003/proxy/jstv-676.m3u8
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="深圳卫视4K.png" group-title="4K",深圳卫视4K
+http://117.66.250.157:5003/proxy/sztv-24725.m3u8
+#EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature 4K" tvg-logo="Love Nature 4K.png" group-title="4K",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
