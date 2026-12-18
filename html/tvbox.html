@@ -2,30 +2,30 @@
 <html lang="zh-cn">
 <head>
     <meta charset="UTF-8" />
-    <title> tv 线路 </title>
-    <link rel="stylesheet" type="text/css" href="./css/style.css" />
-    <link rel="stylesheet" href="./css/theme.css" />
+    <title> tvbox线路 </title>
+    <link rel="stylesheet" type="text/css" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
 </head>
 <body>
 <header class="site-header">
-    <a class="site-brand" href="./index.html">微光工具箱</a>
-    <a href="./index.html">首页</a><a href="./nav.html">网站导航</a><a href="./ai-chat.html">AI 聊天</a>
+    <a class="site-brand" href="../index.html">微光工具箱</a>
+    <a href="../index.html">首页</a><a href="./nav.html">网站导航</a><a href="./ai-chat.html">AI 聊天</a>
 </header>
 
 <main>
     <div class="nav-boxs">
-        <section class="page-heading"><h1>电视线路</h1><p>可用的电视直播地址。</p></section>
+        <section class="page-heading"><h1>TVBox 线路</h1><p>TVBox 订阅与配置地址。</p></section>
        <div class="nav-box"></div>
     </div>
     
 </main>
-<script src="./js/site-data.js"></script>
+<script src="../js/site-data.js"></script>
 <script>
     loadData();
     function loadData() {
-        fetch('./json/tv.json').then(response => {
+        fetch('../data/tvbox.json').then(response => {
             return response.json();
-        }).catch(() => window.siteData.tv).then(jsondata => {
+        }).catch(() => window.siteData.tvbox).then(jsondata => {
             var box = document.getElementsByClassName('nav-box');
             box[0].innerHTML = '';
             jsondata.forEach(j => {
@@ -59,6 +59,6 @@
     }
     
 </script>
-<script src="./js/theme.js"></script>
+<script src="../js/theme.js"></script>
 </body>
 </html>

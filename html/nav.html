@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8" />
     <title> Nav </title>
-    <link rel="stylesheet" type="text/css" href="./css/style.css" />
-    <link rel="stylesheet" href="./css/theme.css" />
+    <link rel="stylesheet" type="text/css" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
 </head>
 <body id="skins">
 <header class="site-header">
-    <a class="site-brand" href="./index.html">微光工具箱</a>
-    <a href="./index.html">首页</a>
+    <a class="site-brand" href="../index.html">微光工具箱</a>
+    <a href="../index.html">首页</a>
     <a class="current" href="./nav.html">网站导航</a>
     <a href="./ai-chat.html">AI 聊天</a>
 </header>
@@ -22,11 +22,11 @@
     </div>
 
 </main>
-<script src="./js/site-data.js"></script>
+<script src="../js/site-data.js"></script>
 <script>
     var typeMap = {};
     var typeNode = '';
-    fetch('./json/type.json').then(response => {
+    fetch('../data/type.json').then(response => {
         return response.json();
     }).catch(() => window.siteData.types).then(types => {
         var x = document.getElementsByClassName('nav-type');
@@ -57,7 +57,7 @@
     });
 
     function loadData() {
-        fetch('./json/nav.json').then(response => {
+        fetch('../data/nav.json').then(response => {
             return response.json();
         }).catch(() => window.siteData.nav).then(jsondata => {
             var box = document.getElementsByClassName('nav-box');
@@ -108,6 +108,6 @@
     }
 
 </script>
-<script src="./js/theme.js"></script>
+<script src="../js/theme.js"></script>
 </body>
 </html>

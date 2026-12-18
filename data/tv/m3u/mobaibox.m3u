@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"  url-logos="https://utear.github.io/tv/logo/"
+#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"  url-logos="https://utear.github.io/data/tv/logo/"
 #EXTINF:-1 tvg-name="8K测试 48M4320" tvg-logo="8K测试.png",8K测试 48M4320
 http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
 #EXTINF:-1 tvg-name="CCTV16-4K 18M2160" tvg-logo="CCTV16-4K.png",CCTV16-4K 18M2160
