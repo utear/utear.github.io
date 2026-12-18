@@ -4,45 +4,48 @@
     <meta charset="UTF-8" />
     <title> Nav </title>
     <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/theme.css" />
 </head>
-<body id="skins" class="skin">
-<header class="align-right">
-    <a href="./index.html">首页</a> 
-    <a href="/linux-command">linux 命令</a>
-
-    <button onclick="changeSkin()" class="right-10">skin</button>
+<body id="skins">
+<header class="site-header">
+    <a class="site-brand" href="./index.html">微光工具箱</a>
+    <a href="./index.html">首页</a>
+    <a class="current" href="./nav.html">网站导航</a>
+    <a href="./ai-chat.html">AI 聊天</a>
 </header>
 
 <main>
+    <section class="page-heading"><h1>网站导航</h1><p>按分类浏览收藏的网站。</p></section>
     <div class="nav-boxs">
        <div class="nav-type"></div>
        <div class="nav-box"></div>
     </div>
-    
+
 </main>
+<script src="./js/site-data.js"></script>
 <script>
     var typeMap = {};
     var typeNode = '';
     fetch('./json/type.json').then(response => {
         return response.json();
-    }).then(types => {
+    }).catch(() => window.siteData.types).then(types => {
         var x = document.getElementsByClassName('nav-type');
         var all = document.createElement('div');
-        all.classList = 'nav-type-li';
+        all.className = 'nav-type-li';
         all.data = '';
         all.textContent = '全部';
         x[0].appendChild(all);
 
         types.forEach(type => {
             var t = document.createElement('div');
-            t.classList = 'nav-type-li ';
+            t.className = 'nav-type-li ';
             t.data = type.type;
             t.textContent = type.name;
             console.log(t);
             x[0].appendChild(t);
             typeMap[type.type] = type.name;
         });
-        
+
         var navTypeLi = document.getElementsByClassName('nav-type-li');
         for (var i=0;i < navTypeLi.length; i++) {
             navTypeLi[i].addEventListener('click', function(e) {
@@ -56,27 +59,27 @@
     function loadData() {
         fetch('./json/nav.json').then(response => {
             return response.json();
-        }).then(jsondata => {
+        }).catch(() => window.siteData.nav).then(jsondata => {
             var box = document.getElementsByClassName('nav-box');
             box[0].innerHTML = '';
             jsondata.forEach(j => {
                 if (typeNode == '' || (typeNode != '' && typeNode == j.type)) {
                     var addr = document.createElement('div');
-                    addr.classList = 'nav-contents';
+                    addr.className = 'nav-contents';
                     var type = document.createElement('div');
-                    type.classList = 'nav-content nav-content-type';
+                    type.className = 'nav-content nav-content-type';
                     type.data = j.type;
                     type.textContent = typeMap[j.type];
                     addr.appendChild(type);
 
                     var type = document.createElement('div');
-                    type.classList = 'nav-content nav-content-name';
+                    type.className = 'nav-content nav-content-name';
                     type.textContent = j.name;
                     addr.appendChild(type);
 
                     var type = document.createElement('div');
                     var a = document.createElement('a');
-                    type.classList = 'nav-content nav-content-address';
+                    type.className = 'nav-content nav-content-address';
                     a.textContent = j.address;
                     a.href = j.address;
                     a.target = '_blank';
@@ -85,13 +88,13 @@
 
 
                     var type = document.createElement('div');
-                    type.classList = 'nav-content nav-content-desc';
+                    type.className = 'nav-content nav-content-desc';
                     type.textContent = j.desc;
                     addr.appendChild(type);
-                    
+
                     box[0].appendChild(addr);
                 }
-                
+
             });
 
             var navTypeLi = document.getElementsByClassName('nav-content-type');
@@ -103,16 +106,8 @@
             }
         });
     }
-    
-    function changeSkin() {
-        var skins = document.getElementById("skins");
-        if (skins.classList.contains("skin")) {
-            skins.setAttribute("class", "skin-dark");
-        } else {
-            skins.setAttribute("class", "skin");
-        }
-    }
-    
+
 </script>
+<script src="./js/theme.js"></script>
 </body>
 </html>

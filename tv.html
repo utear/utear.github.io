@@ -4,39 +4,42 @@
     <meta charset="UTF-8" />
     <title> tv 线路 </title>
     <link rel="stylesheet" type="text/css" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/theme.css" />
 </head>
 <body>
-<header class="align-right">
-    <a href="./index.html"> index </a>
+<header class="site-header">
+    <a class="site-brand" href="./index.html">微光工具箱</a>
+    <a href="./index.html">首页</a><a href="./nav.html">网站导航</a><a href="./ai-chat.html">AI 聊天</a>
 </header>
 
 <main>
     <div class="nav-boxs">
-        <h2 style="margin: 0.5em auto; text-align: center;"> tv 线路 </h2>
+        <section class="page-heading"><h1>电视线路</h1><p>可用的电视直播地址。</p></section>
        <div class="nav-box"></div>
     </div>
     
 </main>
+<script src="./js/site-data.js"></script>
 <script>
     loadData();
     function loadData() {
         fetch('./json/tv.json').then(response => {
             return response.json();
-        }).then(jsondata => {
+        }).catch(() => window.siteData.tv).then(jsondata => {
             var box = document.getElementsByClassName('nav-box');
             box[0].innerHTML = '';
             jsondata.forEach(j => {
                 var addr = document.createElement('div');
-                addr.classList = 'nav-contents';
+                addr.className = 'nav-contents';
 
                 var type = document.createElement('div');
-                type.classList = 'nav-content nav-content-name';
+                type.className = 'nav-content nav-content-name';
                 type.textContent = j.name;
                 addr.appendChild(type);
 
                 var type = document.createElement('div');
                 var a = document.createElement('a');
-                type.classList = 'nav-content nav-content-address';
+                type.className = 'nav-content nav-content-address';
                 a.textContent = j.address;
                 a.href = j.address;
                 a.target = '_blank';
@@ -45,7 +48,7 @@
 
 
                 var type = document.createElement('div');
-                type.classList = 'nav-content nav-content-desc';
+                type.className = 'nav-content nav-content-desc';
                 addr.appendChild(type);
                 
                 box[0].appendChild(addr);
@@ -56,5 +59,6 @@
     }
     
 </script>
+<script src="./js/theme.js"></script>
 </body>
 </html>

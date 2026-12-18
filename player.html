@@ -2,18 +2,21 @@
 <html lang="zh-CN">
 <head>
     <meta charset="utf-8" />
-    <meta title="player index"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>视频播放器</title>
 
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/theme.css" />
     <link rel="stylesheet" href="./css/video-js.css" />
     <script src="./js/video.js" ></script>
     <script src="./js/hls.js" ></script>
 </head>
-<body class="bg-black">
-  <div class="main">
-    <h1> Player <input id="videoUrl" class="width-70" value="" /> <button type="button" onclick="playerVideo()">播放</button> </h1>
-
-    <div class="width-100">
+<body>
+  <header class="site-header"><a class="site-brand" href="./index.html">微光工具箱</a><a href="./index.html">首页</a><a href="./nav.html">网站导航</a><a href="./ai-chat.html">AI 聊天</a></header>
+  <main class="player-page">
+    <section class="page-heading"><h1>视频播放器</h1><p>粘贴 HLS 或 M3U8 地址开始播放。</p></section>
+    <div class="player-controls"><input id="videoUrl" value="" placeholder="https://example.com/stream.m3u8" aria-label="视频地址"><button type="button" onclick="playerVideo()">播放</button></div>
+    <div class="video-frame">
         <!-- 视频播放器容器 -->
         <video id="my-player" class="video-js vjs-default-skin" controls preload="auto" width="640" height="360">
           <p class="vjs-no-js">
@@ -23,7 +26,7 @@
           </p>
         </video>
     </div>
-  </div>
+  </main>
 <script>
 let options = {
     controls: true,
@@ -62,5 +65,6 @@ function playerVideo() {
 }
 
 </script>
+<script src="./js/theme.js"></script>
 </body>
 </html>
