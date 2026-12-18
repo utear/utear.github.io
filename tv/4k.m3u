@@ -10,8 +10,6 @@ http://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-id="浙江4k" tvg-name="浙江4K" tvg-logo="浙江4K.png" group-title="4K",浙江4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1 tvg-id="翡翠台4k" tvg-name="翡翠台4k" tvg-logo="翡翠台4k.png" group-title="4K",翡翠台4k
-http://o11.163189.xyz/stream/tvb/fct4k/
 
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="江苏卫视4K.png" group-title="4K",江苏卫视4K
 http://117.66.250.157:5003/proxy/jstv-676.m3u8
